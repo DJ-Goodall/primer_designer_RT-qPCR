@@ -1,0 +1,18 @@
+{
+ "GRCh38": {
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz",
+  "note": "GRCh38 primary assembly, no alt contigs (UCSC chromosome names)",
+  "file": "GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz",
+  "sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+  "bytes": 872949833,
+  "retrieved": "2026-10-27T08:15:15+00:00"
+ },
+ "refseq_rna": {
+  "url": "https://ftp.ncbi.nlm.nih.gov/refseq/H_sapiens/annotation/GRCh38_latest/refseq_identifiers/GRCh38_latest_rna.fna.gz",
+  "note": "RefSeq human transcripts (NM_/NR_/XM_/XR_), GRCh38 annotation",
+  "file": "GRCh38_latest_rna.fna.gz",
+  "sha256": "ef8877f29b9d7bfc01f5673c54b0cd7aa7e69d7459886ac1d6dc84b19f3b7f3f",
+  "bytes": 135018606,
+  "retrieved": "2026-10-27T08:16:23+00:00"
+ }
+}

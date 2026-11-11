@@ -1,0 +1,32 @@
+target	subject	kind	gene	title	primers	start	end	size	mismatches	tier	class
+BCL2_NM_000633	XM_047437734.1	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X4, mRNA	fw+rv	1884	1972	89	0/0	strong	isoform
+BCL2_NM_000633	XM_047437733.1	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X1, mRNA	fw+rv	1884	1972	89	0/0	strong	isoform
+BCL2_NM_000633	XM_017025917.3	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X3, mRNA	fw+rv	1342	1430	89	0/0	strong	isoform
+BCL2_NM_000633	XM_011526135.4	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X2, mRNA	fw+rv	1884	1972	89	0/0	strong	isoform
+BCL2_NM_000633	NM_000657.3	tx	BCL2	Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant beta, mRNA	fw+rv	1342	1430	89	0/0	strong	isoform
+BCL2_NM_000633	NM_000633.3	tx	BCL2	Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA	fw+rv	1342	1430	89	0/0	strong	target
+BCL2_NM_000633	chr18	genome			rv+fw	63318119	63318207	89	0/0	strong	gdna_target
+HRAS_NM_005343	NM_176795.5	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 2, mRNA	fw+rv	580	781	202	0/0	strong	isoform
+HRAS_NM_005343	NM_005343.4	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 1, mRNA	fw+rv	580	699	120	0/0	strong	target
+HRAS_NM_005343	NM_001318054.2	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 4, mRNA	fw+rv	580	781	202	0/0	strong	isoform
+HRAS_NM_005343	NM_001130442.3	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 3, mRNA	fw+rv	580	699	120	0/0	strong	isoform
+HRAS_NM_005343	chr11	genome			rv+fw	532721	533537	817	0/0	strong	gdna_target
+KRAS_NM_004985	XM_047428826.1	tx	KRAS	PREDICTED: Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant X1, mRNA	fw+rv	191	368	178	0/0	strong	isoform
+KRAS_NM_004985	NM_033360.4	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant a, mRNA	fw+rv	204	381	178	0/0	strong	isoform
+KRAS_NM_004985	NM_004985.5	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant b, mRNA	fw+rv	204	381	178	0/0	strong	target
+KRAS_NM_004985	NM_001369787.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant d, mRNA	fw+rv	191	368	178	0/0	strong	isoform
+KRAS_NM_004985	NM_001369786.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant c, mRNA	fw+rv	191	368	178	0/0	strong	isoform
+KIT_NM_000222	NM_001385292.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 8, mRNA	fw+rv	211	313	103	0/0	strong	isoform
+KIT_NM_000222	NM_001385290.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 7, mRNA	fw+rv	211	313	103	0/0	strong	isoform
+KIT_NM_000222	NM_001385288.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 6, mRNA	fw+rv	211	313	103	0/0	strong	isoform
+KIT_NM_000222	NM_001385286.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 5, mRNA	fw+rv	211	313	103	0/0	strong	isoform
+KIT_NM_000222	NM_001385285.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 4, mRNA	fw+rv	211	313	103	0/0	strong	isoform
+KIT_NM_000222	NM_001385284.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 3, mRNA	fw+rv	211	313	103	0/0	strong	isoform
+KIT_NM_000222	NM_001093772.2	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 2, mRNA	fw+rv	211	313	103	0/0	strong	isoform
+KIT_NM_000222	NM_000222.3	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 1, mRNA	fw+rv	211	313	103	0/0	strong	target
+KIT_NM_000222	chr4	genome			fw+rv	54695597	54695699	103	0/0	strong	gdna_target
+MYC_NM_002467	NM_002467.6	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 1, mRNA	fw+rv	1345	1440	96	0/0	strong	target
+MYC_NM_002467	NM_001354870.1	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 2, mRNA	fw+rv	2139	2234	96	0/0	strong	isoform
+MYC_NM_002467	chr8	genome			fw+rv	127740575	127740670	96	0/0	strong	gdna_target
+VEGFA_NM_001025366	NM_001171623.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1550	1724	175	0/0	strong	isoform
+VEGFA_NM_001025366	NM_001025366.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1550	1724	175	0/0	strong	target

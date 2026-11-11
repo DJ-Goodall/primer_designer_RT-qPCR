@@ -1,0 +1,136 @@
+# RT-qPCR primer design run configuration
+#
+#   conda activate rtqpcr-primers
+#   python -m rtqpcr_designer --config config/config.yaml
+#
+# Paths are relative to the project root (the folder holding this config/ dir).
+# Every value below has a built-in default (rtqpcr_designer/config.py), so a run
+# config only needs the keys it changes; copy this file per experiment.
+
+run:
+  name: ""                 # optional; appended to the output folder name
+  targets_dir: targets     # one sub-folder per target, each holding one mRNA FASTA
+  output_root: .           # outputs go to <output_root>/<YYYYMMDD>_primer_outputs[_name]/
+  n_options: 5             # options (sets) designed per target; override per target below
+  threads: 4               # BLAST threads
+
+# ---------------------------------------------------------------------------
+# What to design. Entries are target folder names in targets/ (the FASTA file
+# stem, e.g. "HRAS", is accepted too).
+#   in both lists      -> linked sets: RT primer + qPCR pair inside its cDNA
+#   in qpcr_targets    -> qPCR fw/rv pairs only
+#   in rt_targets      -> RT primers only
+# ---------------------------------------------------------------------------
+rt_targets:
+  - HRAS_NM_005343
+  - KIT_NM_000222
+  - KRAS_NM_004985
+  - VEGFA_NM_001025366
+
+qpcr_targets:
+  - BCL2_NM_000633
+  - HRAS_NM_005343
+  - KIT_NM_000222
+  - KRAS_NM_004985
+  - MYC_NM_002467
+  - VEGFA_NM_001025366
+
+# Optional per-target settings, keyed like the lists above.
+#   name:         oligo name prefix (default: gene symbol from the FASTA header)
+#   n_options:    overrides run.n_options
+#   cds:          [start, end] 1-based, overrides the longest-ORF CDS call
+#   qpcr_region:  [start, end] window the qPCR amplicon must lie in
+#   rt_region:    [start, end] window the RT primer must lie in
+targets: {}
+#  KRAS_NM_004985:
+#    n_options: 3
+#    qpcr_region: [150, 700]
+
+# ---------------------------------------------------------------------------
+# Design constraints
+# ---------------------------------------------------------------------------
+design:
+  cdna_min_length: 400      # RT primer 5' end must be >= this far from the transcript 5' end
+  amplicon: {min: 80, max: 150}
+  rt_gap: {min: 20, max: 300}   # nt between the qPCR rv primer and the RT primer (linked sets)
+
+  # qPCR primers from every target run on one thermal program, so the Tm window
+  # is shared run-wide and kept tight.
+  qpcr_primer:
+    size: {min: 18, opt: 20, max: 24}
+    tm:   {min: 59.0, opt: 60.0, max: 61.0}
+    gc:   {min: 40.0, opt: 50.0, max: 60.0}
+    max_pair_tm_diff: 1.0
+    max_poly_x: 4
+    max_end_gc: 3            # max G/C in the last 5 bases (3' clamp without over-stability)
+    conditions: {mv_mM: 50.0, dv_mM: 1.5, dntp_mM: 0.6, oligo_nM: 50.0}
+
+  rt_primer:
+    size: {min: 25, opt: 28, max: 32}
+    tm:   {min: 62.0, opt: 65.0, max: 68.0}
+    gc:   {min: 40.0, opt: 50.0, max: 60.0}
+    max_poly_x: 4
+    max_end_gc: 3
+    conditions: {mv_mM: 50.0, dv_mM: 1.5, dntp_mM: 0.6, oligo_nM: 50.0}
+
+  # Exon-junction placement (exons from aligning the mRNA to the genome)
+  junction:
+    min_3prime_overlap: 5    # bases a junction-spanning primer must extend past the junction at its 3' end
+    min_5prime_overlap: 7
+    gdna_max_product: 1000   # an intron-flanking pair whose genomic product is longer counts as gDNA-safe
+
+  # Option diversity: options for one target share no oligo, and their
+  # amplicons (or RT sites) start at least this far apart.
+  min_option_offset: 15
+
+  # Ranking: earlier criteria win outright; later ones break ties.
+  #   cds           amplicon inside CDS > partly inside > UTR
+  #   exon_junction spans a junction / flanks a long intron > flanks short intron > none
+  #   warnings      fewer QC warnings
+  #   penalty       primer3 penalty + Tm-difference + dimer terms
+  ranking: [cds, exon_junction, warnings, penalty]
+
+# ---------------------------------------------------------------------------
+# QC thresholds. dG in kcal/mol at 37 C; Tm of a structure in C.
+# fail = candidate removed, warn = kept but flagged and ranked lower.
+# ---------------------------------------------------------------------------
+qc:
+  structure_tm_fail: 47.0       # any hairpin/dimer melting at or above this is removed (primer3 default)
+  hairpin_dg_warn: -3.0
+  dimer_dg_warn: -9.0           # whole-primer self/hetero dimer
+  dimer_3prime_dg_warn: -5.0    # dimer that pairs the 3' end (extendable)
+  g_run_warn: 4                 # GGGG or longer inside a primer
+  dinucleotide_repeat_warn: 4   # e.g. ATATATAT
+  amplicon_gc: {min: 35.0, max: 65.0}
+  pqs_check: true               # flag G4 motifs in the amplicon and the RT read-through path
+
+# ---------------------------------------------------------------------------
+# Genome alignment (exon map) and BLAST specificity
+# ---------------------------------------------------------------------------
+exons:
+  enabled: true
+  genome_db: databases/blast/GRCh38
+  min_identity: 97.0
+
+blast:
+  enabled: true
+  bin_dir: ""                   # folder holding blastn/blastdbcmd; empty = use PATH
+  db: databases/blast/human     # genome + RefSeq transcripts
+  # A site is primable when the primer matches it over its full length with
+  # at most max_3prime_mismatches in its last three_prime_window bases and few
+  # mismatches overall. "Few" is set by chance: a 20-mer has ~1,800 genomic
+  # sites with <=4 mismatches, ~160 with <=3, ~10 with <=2, so:
+  fail_max_mismatches: 2        # off-target product from sites this close -> set fails
+  warn_max_mismatches: 3        # ... this close -> WEAK_OFFTARGET warning (~5% of sets by chance)
+  three_prime_window: 5
+  max_3prime_mismatches: 1
+  max_product: 2000             # off-target products up to this size are counted
+  word_size: 11                 # 7 = Primer-BLAST sensitivity at ~10x the run time
+  overfetch: 3                  # candidates BLASTed per needed option per round
+
+pool:
+  enabled: true                 # cross-check all RT primers of a run (pooled RT) and pick a compatible set
+
+report:
+  render: true                  # render the R HTML QC report into the output folder
+  rscript: ""                   # empty = Rscript from the active conda env / PATH

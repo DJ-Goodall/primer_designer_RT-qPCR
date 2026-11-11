@@ -1,0 +1,16 @@
+# Local BLAST databases (~2 GB). Rebuild with
+#   python ../barcode_designer/scripts/build_blast_db.py --db-dir databases/blast
+# blast_manifest.json records the exact sources and checksums, so it is kept.
+databases/blast/*
+!databases/blast/blast_manifest.json
+
+# Exon-map and BLAST-site caches (rebuilt automatically)
+cache/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# knitr intermediates
+report/*.knit.md
+report/*_files/

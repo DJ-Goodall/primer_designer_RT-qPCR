@@ -1,0 +1,185 @@
+set_id	target	subject	kind	gene	title	primers	start	end	size	mismatches	tier	class
+HRAS_set1	HRAS_NM_005343	NM_176795.5	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 2, mRNA	fw+rv	366	514	149	0/0	strong	isoform
+HRAS_set1	HRAS_NM_005343	NM_005343.4	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 1, mRNA	fw+rv	366	514	149	0/0	strong	target
+HRAS_set1	HRAS_NM_005343	NM_001318054.2	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 4, mRNA	fw+rv	366	514	149	0/0	strong	isoform
+HRAS_set1	HRAS_NM_005343	NM_001130442.3	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 3, mRNA	fw+rv	366	514	149	0/0	strong	isoform
+HRAS_set2	HRAS_NM_005343	NM_176795.5	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 2, mRNA	fw+rv	309	430	122	0/0	strong	isoform
+HRAS_set2	HRAS_NM_005343	NM_005343.4	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 1, mRNA	fw+rv	309	430	122	0/0	strong	target
+HRAS_set2	HRAS_NM_005343	NM_001318054.2	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 4, mRNA	fw+rv	309	430	122	0/0	strong	isoform
+HRAS_set2	HRAS_NM_005343	NM_001130442.3	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 3, mRNA	fw+rv	309	430	122	0/0	strong	isoform
+HRAS_set3	HRAS_NM_005343	NM_176795.5	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 2, mRNA	fw+rv	413	520	108	0/0	strong	isoform
+HRAS_set3	HRAS_NM_005343	NM_005343.4	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 1, mRNA	fw+rv	413	520	108	0/0	strong	target
+HRAS_set3	HRAS_NM_005343	NM_001318054.2	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 4, mRNA	fw+rv	413	520	108	0/0	strong	isoform
+HRAS_set3	HRAS_NM_005343	NM_001130442.3	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 3, mRNA	fw+rv	413	520	108	0/0	strong	isoform
+HRAS_set4	HRAS_NM_005343	NM_176795.5	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 2, mRNA	fw+rv	396	515	120	0/0	strong	isoform
+HRAS_set4	HRAS_NM_005343	NM_005343.4	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 1, mRNA	fw+rv	396	515	120	0/0	strong	target
+HRAS_set4	HRAS_NM_005343	NM_001318054.2	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 4, mRNA	fw+rv	396	515	120	0/0	strong	isoform
+HRAS_set4	HRAS_NM_005343	NM_001130442.3	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 3, mRNA	fw+rv	396	515	120	0/0	strong	isoform
+HRAS_set5	HRAS_NM_005343	NM_176795.5	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 2, mRNA	fw+rv	491	571	81	0/0	strong	isoform
+HRAS_set5	HRAS_NM_005343	NM_005343.4	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 1, mRNA	fw+rv	491	571	81	0/0	strong	target
+HRAS_set5	HRAS_NM_005343	NM_001318054.2	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 4, mRNA	fw+rv	491	571	81	0/0	strong	isoform
+HRAS_set5	HRAS_NM_005343	NM_001130442.3	tx	HRAS	Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 3, mRNA	fw+rv	491	571	81	0/0	strong	isoform
+KIT_set1	KIT_NM_000222	NM_001385292.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 8, mRNA	fw+rv	2416	2560	145	0/0	strong	isoform
+KIT_set1	KIT_NM_000222	NM_001385290.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 7, mRNA	fw+rv	2428	2572	145	0/0	strong	isoform
+KIT_set1	KIT_NM_000222	NM_001385288.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 6, mRNA	fw+rv	2419	2563	145	0/0	strong	isoform
+KIT_set1	KIT_NM_000222	NM_001385286.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 5, mRNA	fw+rv	2413	2557	145	0/0	strong	isoform
+KIT_set1	KIT_NM_000222	NM_001385285.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 4, mRNA	fw+rv	2425	2569	145	0/0	strong	isoform
+KIT_set1	KIT_NM_000222	NM_001385284.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 3, mRNA	fw+rv	2431	2575	145	0/0	strong	isoform
+KIT_set1	KIT_NM_000222	NM_001093772.2	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 2, mRNA	fw+rv	2416	2560	145	0/0	strong	isoform
+KIT_set1	KIT_NM_000222	NM_000222.3	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 1, mRNA	fw+rv	2428	2572	145	0/0	strong	target
+KIT_set2	KIT_NM_000222	NM_001385292.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 8, mRNA	fw+rv	96	245	150	0/0	strong	isoform
+KIT_set2	KIT_NM_000222	NM_001385290.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 7, mRNA	fw+rv	96	245	150	0/0	strong	isoform
+KIT_set2	KIT_NM_000222	NM_001385288.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 6, mRNA	fw+rv	96	245	150	0/0	strong	isoform
+KIT_set2	KIT_NM_000222	NM_001385286.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 5, mRNA	fw+rv	96	245	150	0/0	strong	isoform
+KIT_set2	KIT_NM_000222	NM_001385285.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 4, mRNA	fw+rv	96	245	150	0/0	strong	isoform
+KIT_set2	KIT_NM_000222	NM_001385284.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 3, mRNA	fw+rv	96	245	150	0/0	strong	isoform
+KIT_set2	KIT_NM_000222	NM_001093772.2	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 2, mRNA	fw+rv	96	245	150	0/0	strong	isoform
+KIT_set2	KIT_NM_000222	NM_000222.3	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 1, mRNA	fw+rv	96	245	150	0/0	strong	target
+KIT_set3	KIT_NM_000222	NM_001385292.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 8, mRNA	fw+rv	2759	2902	144	0/0	strong	isoform
+KIT_set3	KIT_NM_000222	NM_001385290.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 7, mRNA	fw+rv	2771	2914	144	0/0	strong	isoform
+KIT_set3	KIT_NM_000222	NM_001385288.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 6, mRNA	fw+rv	2762	2905	144	0/0	strong	isoform
+KIT_set3	KIT_NM_000222	NM_001385286.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 5, mRNA	fw+rv	2756	2899	144	0/0	strong	isoform
+KIT_set3	KIT_NM_000222	NM_001385285.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 4, mRNA	fw+rv	2768	2911	144	0/0	strong	isoform
+KIT_set3	KIT_NM_000222	NM_001385284.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 3, mRNA	fw+rv	2774	2917	144	0/0	strong	isoform
+KIT_set3	KIT_NM_000222	NM_001093772.2	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 2, mRNA	fw+rv	2759	2902	144	0/0	strong	isoform
+KIT_set3	KIT_NM_000222	NM_000222.3	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 1, mRNA	fw+rv	2771	2914	144	0/0	strong	target
+KIT_set3	KIT_NM_000222	chr4	genome			fw+rv	54737191	54738482	1292	0/0	strong	gdna_target
+KIT_set4	KIT_NM_000222	NM_001385292.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 8, mRNA	fw+rv	2320	2435	116	0/0	strong	isoform
+KIT_set4	KIT_NM_000222	NM_001385290.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 7, mRNA	fw+rv	2332	2447	116	0/0	strong	isoform
+KIT_set4	KIT_NM_000222	NM_001385288.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 6, mRNA	fw+rv	2323	2438	116	0/0	strong	isoform
+KIT_set4	KIT_NM_000222	NM_001385286.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 5, mRNA	fw+rv	2317	2432	116	0/0	strong	isoform
+KIT_set4	KIT_NM_000222	NM_001385285.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 4, mRNA	fw+rv	2329	2444	116	0/0	strong	isoform
+KIT_set4	KIT_NM_000222	NM_001385284.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 3, mRNA	fw+rv	2335	2450	116	0/0	strong	isoform
+KIT_set4	KIT_NM_000222	NM_001093772.2	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 2, mRNA	fw+rv	2320	2435	116	0/0	strong	isoform
+KIT_set4	KIT_NM_000222	NM_000222.3	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 1, mRNA	fw+rv	2332	2447	116	0/0	strong	target
+KIT_set4	KIT_NM_000222	chr4	genome			fw+rv	54731911	54733097	1187	0/0	strong	gdna_target
+KIT_set5	KIT_NM_000222	NM_001385292.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 8, mRNA	fw+rv	598	707	110	0/0	strong	isoform
+KIT_set5	KIT_NM_000222	NM_001385290.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 7, mRNA	fw+rv	598	707	110	0/0	strong	isoform
+KIT_set5	KIT_NM_000222	NM_001385288.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 6, mRNA	fw+rv	598	707	110	0/0	strong	isoform
+KIT_set5	KIT_NM_000222	NM_001385286.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 5, mRNA	fw+rv	598	707	110	0/0	strong	isoform
+KIT_set5	KIT_NM_000222	NM_001385285.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 4, mRNA	fw+rv	598	707	110	0/0	strong	isoform
+KIT_set5	KIT_NM_000222	NM_001385284.1	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 3, mRNA	fw+rv	598	707	110	0/0	strong	isoform
+KIT_set5	KIT_NM_000222	NM_001093772.2	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 2, mRNA	fw+rv	598	707	110	0/0	strong	isoform
+KIT_set5	KIT_NM_000222	NM_000222.3	tx	KIT	Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 1, mRNA	fw+rv	598	707	110	0/0	strong	target
+KIT_set5	KIT_NM_000222	chr4	genome			fw+rv	54698486	54699659	1174	0/0	strong	gdna_target
+KRAS_set1	KRAS_NM_004985	XM_047428826.1	tx	KRAS	PREDICTED: Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant X1, mRNA	fw+rv	226	366	141	0/0	strong	isoform
+KRAS_set1	KRAS_NM_004985	NM_033360.4	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant a, mRNA	fw+rv	239	379	141	0/0	strong	isoform
+KRAS_set1	KRAS_NM_004985	NM_004985.5	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant b, mRNA	fw+rv	239	379	141	0/0	strong	target
+KRAS_set1	KRAS_NM_004985	NM_001369787.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant d, mRNA	fw+rv	226	366	141	0/0	strong	isoform
+KRAS_set1	KRAS_NM_004985	NM_001369786.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant c, mRNA	fw+rv	226	366	141	0/0	strong	isoform
+KRAS_set2	KRAS_NM_004985	NM_004985.5	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant b, mRNA	fw+rv	567	655	89	0/0	strong	target
+KRAS_set2	KRAS_NM_004985	NM_001369787.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant d, mRNA	fw+rv	554	642	89	0/0	strong	isoform
+KRAS_set2	KRAS_NM_004985	chr6	genome			fw+rv	54770968	54771049	82	3/1	weak	off_target_gdna
+KRAS_set3	KRAS_NM_004985	XM_047428826.1	tx	KRAS	PREDICTED: Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant X1, mRNA	fw+rv	369	512	144	0/0	strong	isoform
+KRAS_set3	KRAS_NM_004985	NM_033360.4	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant a, mRNA	fw+rv	382	525	144	0/0	strong	isoform
+KRAS_set3	KRAS_NM_004985	NM_004985.5	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant b, mRNA	fw+rv	382	525	144	0/0	strong	target
+KRAS_set3	KRAS_NM_004985	NM_001369787.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant d, mRNA	fw+rv	369	512	144	0/0	strong	isoform
+KRAS_set3	KRAS_NM_004985	NM_001369786.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant c, mRNA	fw+rv	369	512	144	0/0	strong	isoform
+KRAS_set3	KRAS_NM_004985	chr12	genome			rv+fw	25225729	25227332	1604	0/0	strong	gdna_target
+KRAS_set4	KRAS_NM_004985	NM_004985.5	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant b, mRNA	fw+rv	502	651	150	0/0	strong	target
+KRAS_set4	KRAS_NM_004985	NM_001369787.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant d, mRNA	fw+rv	489	638	150	0/0	strong	isoform
+KRAS_set4	KRAS_NM_004985	NM_002524.5	tx	NRAS	Homo sapiens NRAS proto-oncogene, GTPase (NRAS), mRNA	fw+rv	443	592	150	3/2	weak	off_target_tx
+KRAS_set5	KRAS_NM_004985	XM_047428826.1	tx	KRAS	PREDICTED: Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant X1, mRNA	fw+rv	396	514	119	0/0	strong	isoform
+KRAS_set5	KRAS_NM_004985	NM_033360.4	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant a, mRNA	fw+rv	409	527	119	0/0	strong	isoform
+KRAS_set5	KRAS_NM_004985	NM_004985.5	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant b, mRNA	fw+rv	409	527	119	0/0	strong	target
+KRAS_set5	KRAS_NM_004985	NM_001369787.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant d, mRNA	fw+rv	396	514	119	0/0	strong	isoform
+KRAS_set5	KRAS_NM_004985	NM_001369786.1	tx	KRAS	Homo sapiens KRAS proto-oncogene, GTPase (KRAS), transcript variant c, mRNA	fw+rv	396	514	119	0/0	strong	isoform
+KRAS_set5	KRAS_NM_004985	chr12	genome			rv+fw	25225727	25227305	1579	0/0	strong	gdna_target
+VEGFA_set1	VEGFA_NM_001025366	NM_003376.6	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1369	1515	147	0/0	strong	isoform
+VEGFA_set1	VEGFA_NM_001025366	NM_001204385.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 9, mRNA	fw+rv	1369	1515	147	0/0	strong	isoform
+VEGFA_set1	VEGFA_NM_001025366	NM_001204384.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 9, mRNA	fw+rv	1369	1515	147	0/0	strong	isoform
+VEGFA_set1	VEGFA_NM_001025366	NM_001171625.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1369	1515	147	0/3	weak	isoform
+VEGFA_set1	VEGFA_NM_001025366	NM_001171624.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1369	1515	147	0/0	strong	isoform
+VEGFA_set1	VEGFA_NM_001025366	NM_001171623.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1369	1515	147	0/0	strong	isoform
+VEGFA_set1	VEGFA_NM_001025366	NM_001025367.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1369	1515	147	0/3	weak	isoform
+VEGFA_set1	VEGFA_NM_001025366	NM_001025366.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1369	1515	147	0/0	strong	target
+VEGFA_set2	VEGFA_NM_001025366	NM_003376.6	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001317010.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001204385.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 9, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001204384.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 9, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171630.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 8, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171629.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 7, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171628.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 6, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171627.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 5, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171626.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171625.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171624.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171623.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001171622.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 8, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001033756.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 7, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001025370.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 6, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001025369.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 5, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001025368.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001025367.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1070	1187	118	0/0	strong	isoform
+VEGFA_set2	VEGFA_NM_001025366	NM_001025366.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1070	1187	118	0/0	strong	target
+VEGFA_set3	VEGFA_NM_001025366	NM_003376.6	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1541	1675	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001317010.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1469	1603	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001287044.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 10, mRNA	fw+rv	501	635	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001171626.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1469	1603	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001171625.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1523	1657	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001171624.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1541	1675	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001171623.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1592	1726	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001025368.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1469	1603	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001025367.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1523	1657	135	0/0	strong	isoform
+VEGFA_set3	VEGFA_NM_001025366	NM_001025366.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1592	1726	135	0/0	strong	target
+VEGFA_set4	VEGFA_NM_001025366	NM_003376.6	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001317010.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001204385.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 9, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001204384.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 9, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171630.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 8, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171629.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 7, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171628.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 6, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171627.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 5, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171626.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171625.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171624.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171623.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001171622.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 8, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001033756.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 7, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001025370.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 6, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001025369.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 5, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001025368.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001025367.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1043	1186	144	0/0	strong	isoform
+VEGFA_set4	VEGFA_NM_001025366	NM_001025366.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1043	1186	144	0/0	strong	target
+VEGFA_set5	VEGFA_NM_001025366	NM_003376.6	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001317010.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001204385.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 9, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001204384.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 9, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171630.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 8, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171629.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 7, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171628.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 6, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171627.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 5, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171626.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171625.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171624.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 2, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171623.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001171622.2	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 8, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001033756.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 7, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001025370.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 6, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001025369.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 5, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001025368.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 4, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001025367.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 3, mRNA	fw+rv	1085	1211	127	0/0	strong	isoform
+VEGFA_set5	VEGFA_NM_001025366	NM_001025366.3	tx	VEGFA	Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA	fw+rv	1085	1211	127	0/0	strong	target
+BCL2_set1	BCL2_NM_000633	XM_047437733.1	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X1, mRNA	fw+rv	1937	2035	99	0/0	strong	isoform
+BCL2_set1	BCL2_NM_000633	NM_000633.3	tx	BCL2	Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA	fw+rv	1395	1493	99	0/0	strong	target
+BCL2_set2	BCL2_NM_000633	XM_047437733.1	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X1, mRNA	fw+rv	1995	2096	102	0/0	strong	isoform
+BCL2_set2	BCL2_NM_000633	NM_000633.3	tx	BCL2	Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA	fw+rv	1453	1554	102	0/0	strong	target
+BCL2_set3	BCL2_NM_000633	XM_047437733.1	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X1, mRNA	fw+rv	1896	2035	140	0/0	strong	isoform
+BCL2_set3	BCL2_NM_000633	NM_000633.3	tx	BCL2	Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA	fw+rv	1354	1493	140	0/0	strong	target
+BCL2_set4	BCL2_NM_000633	XM_047437733.1	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X1, mRNA	fw+rv	1960	2097	138	0/0	strong	isoform
+BCL2_set4	BCL2_NM_000633	NM_000633.3	tx	BCL2	Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA	fw+rv	1418	1555	138	0/0	strong	target
+BCL2_set5	BCL2_NM_000633	XM_047437733.1	tx	BCL2	PREDICTED: Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant X1, mRNA	fw+rv	1975	2099	125	0/0	strong	isoform
+BCL2_set5	BCL2_NM_000633	NM_000633.3	tx	BCL2	Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA	fw+rv	1433	1557	125	0/0	strong	target
+MYC_set1	MYC_NM_002467	NM_002467.6	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 1, mRNA	fw+rv	1155	1265	111	0/0	strong	target
+MYC_set1	MYC_NM_002467	NM_001354870.1	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 2, mRNA	fw+rv	1949	2059	111	0/0	strong	isoform
+MYC_set2	MYC_NM_002467	NM_002467.6	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 1, mRNA	fw+rv	1040	1176	137	0/0	strong	target
+MYC_set2	MYC_NM_002467	NM_001354870.1	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 2, mRNA	fw+rv	1834	1970	137	0/0	strong	isoform
+MYC_set3	MYC_NM_002467	NM_002467.6	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 1, mRNA	fw+rv	1061	1189	129	0/0	strong	target
+MYC_set3	MYC_NM_002467	NM_001354870.1	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 2, mRNA	fw+rv	1855	1983	129	0/0	strong	isoform
+MYC_set3	MYC_NM_002467	chr8	genome			fw+rv	127738915	127740419	1505	0/0	strong	gdna_target
+MYC_set4	MYC_NM_002467	NM_002467.6	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 1, mRNA	fw+rv	1345	1489	145	0/0	strong	target
+MYC_set4	MYC_NM_002467	NM_001354870.1	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 2, mRNA	fw+rv	2139	2283	145	0/0	strong	isoform
+MYC_set4	MYC_NM_002467	chr8	genome			fw+rv	127740575	127740719	145	0/0	strong	gdna_target
+MYC_set5	MYC_NM_002467	NM_002467.6	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 1, mRNA	fw+rv	637	765	129	0/0	strong	target
+MYC_set5	MYC_NM_002467	NM_001354870.1	tx	MYC	Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 2, mRNA	fw+rv	1431	1559	129	0/0	strong	isoform
+MYC_set5	MYC_NM_002467	chr8	genome			fw+rv	127738491	127738619	129	0/0	strong	gdna_target

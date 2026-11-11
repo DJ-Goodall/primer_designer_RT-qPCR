@@ -1,0 +1,225 @@
+---
+title: "RT-qPCR primer design QC report"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: flatly
+    self_contained: true
+params:
+  out_dir: "."
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 10, dpi = 110)
+suppressPackageStartupMessages({
+  library(dplyr); library(tidyr); library(readr); library(ggplot2); library(scales)
+})
+rd <- function(name) {
+  f <- file.path(params$out_dir, paste0(name, ".tsv"))
+  if (!file.exists(f) || file.size(f) < 2) return(tibble())
+  read_tsv(f, show_col_types = FALSE, guess_max = 10000)
+}
+summary_t <- rd("summary"); oligos <- rd("oligos"); exons <- rd("exons")
+targets <- rd("targets"); pool <- rd("pool_crosscheck"); prods <- rd("specificity_products")
+dlog <- rd("design_log"); params_t <- rd("parameters"); order_t <- rd("recommended_order")
+P <- setNames(params_t$value, params_t$parameter)
+num <- function(k) as.numeric(P[[k]])
+role_cols <- c(qPCR_fw = "#1b9e77", qPCR_rv = "#d95f02", RT_rv = "#7570b3")
+theme_set(theme_minimal(base_size = 11) + theme(panel.grid.minor = element_blank()))
+tbl <- function(df, ...) knitr::kable(df, ..., format = "html", table.attr = "class='table table-condensed'")
+```
+
+Run folder: `r params$out_dir`
+Run date: `r P[["_run.date"]]` · specificity screen: **`r P[["_run.specificity_screen"]]`** · BLAST database: `r P[["blast.db"]]`
+
+## Run settings
+
+```{r settings}
+keys <- c("design.cdna_min_length", "design.amplicon.min", "design.amplicon.max",
+          "design.rt_gap.min", "design.rt_gap.max",
+          "design.qpcr_primer.tm.min", "design.qpcr_primer.tm.max", "design.qpcr_primer.max_pair_tm_diff",
+          "design.qpcr_primer.size.min", "design.qpcr_primer.size.max",
+          "design.rt_primer.tm.min", "design.rt_primer.tm.max",
+          "design.rt_primer.size.min", "design.rt_primer.size.max", "design.rt_partners_per_pair",
+          "design.ranking", "blast.fail_max_mismatches", "blast.warn_max_mismatches", "blast.max_3prime_mismatches", "blast.word_size")
+tbl(tibble(parameter = keys, value = unname(P[keys])))
+```
+
+## Targets
+
+```{r targets}
+tbl(targets %>% select(target, gene, accession, length, design, options_requested, options_delivered,
+                       CDS, exon_map, n_exons, locus, notes))
+```
+
+## Recommended set per target
+
+One option per target, chosen so that the RT primers can be pooled in one RT
+reaction and every qPCR pair tolerates the carried-over RT primers. Rows are
+ready to order.
+
+```{r recommended}
+if (nrow(order_t)) tbl(order_t) else cat("No designs.")
+```
+
+```{r tm_run, fig.height=3.6}
+if (nrow(oligos)) {
+  qwin <- c(num("design.qpcr_primer.tm.min"), num("design.qpcr_primer.tm.max"))
+  rwin <- c(num("design.rt_primer.tm.min"), num("design.rt_primer.tm.max"))
+  win <- tibble(role = c("qPCR_fw", "qPCR_rv", "RT_rv"), lo = c(qwin[1], qwin[1], rwin[1]), hi = c(qwin[2], qwin[2], rwin[2]))
+  ggplot(oligos, aes(Tm, gene, colour = role, shape = recommended)) +
+    geom_rect(data = win, aes(xmin = lo, xmax = hi, ymin = -Inf, ymax = Inf), inherit.aes = FALSE,
+              fill = "grey85", alpha = 0.5) +
+    geom_point(size = 2.6, alpha = 0.85, position = position_jitter(height = 0.15, seed = 1)) +
+    facet_wrap(~role, scales = "free_x") +
+    scale_colour_manual(values = role_cols, guide = "none") +
+    scale_shape_manual(values = c(`TRUE` = 16, `FALSE` = 1), name = "recommended") +
+    labs(x = "Tm (°C, primer3 SantaLucia)", y = NULL,
+         title = "Primer Tm across the run (grey = allowed window)",
+         subtitle = sprintf("qPCR primers share one thermal program: recommended qPCR primers span %s–%s °C",
+                            P[["_pool.qpcr_tm_min"]], P[["_pool.qpcr_tm_max"]]))
+}
+```
+
+## Transcript maps
+
+Each row is one option (set 1 = best ranked). Exons alternate grey shades;
+the thick band is the CDS. Arrows are primers (3' end at the arrowhead); the
+dashed line from an RT primer runs to the transcript 5' end, i.e. the cDNA it
+primes. Recommended sets are drawn in full colour.
+
+```{r maps, results="asis"}
+draw_map <- function(tg) {
+  tr <- targets %>% filter(target == tg)
+  ex <- exons %>% filter(target == tg)
+  ol <- oligos %>% filter(target == tg)
+  if (!nrow(ol)) return(NULL)
+  L <- tr$length
+  cds <- suppressWarnings(as.numeric(strsplit(tr$CDS, "-")[[1]]))
+  nopt <- max(ol$option)
+  ol <- ol %>% mutate(y = -option, x0 = ifelse(role == "qPCR_fw", start, end),
+                      x1 = ifelse(role == "qPCR_fw", end, start))
+  amp <- ol %>% filter(role != "RT_rv") %>% group_by(option, recommended) %>%
+    summarise(s = min(start), e = max(end), .groups = "drop") %>% mutate(y = -option)
+  rt <- ol %>% filter(role == "RT_rv")
+  g <- ggplot()
+  if (nrow(ex)) g <- g + geom_rect(data = ex, aes(xmin = tx_start, xmax = tx_end, ymin = 0.25, ymax = 0.75,
+                                                  fill = factor(exon %% 2)), colour = "white") +
+    geom_text(data = ex %>% filter(tx_end - tx_start > L / 40), aes(x = (tx_start + tx_end) / 2, y = 0.5, label = exon), size = 2.6)
+  else g <- g + annotate("rect", xmin = 1, xmax = L, ymin = 0.25, ymax = 0.75, fill = "grey80")
+  if (length(cds) == 2 && all(!is.na(cds))) g <- g + annotate("rect", xmin = cds[1], xmax = cds[2], ymin = 0.85, ymax = 1.0, fill = "#4a6fa5")
+  if (nrow(rt)) g <- g + geom_segment(data = rt, aes(x = 1, xend = start, y = y - 0.18, yend = y - 0.18, alpha = recommended),
+                                      linetype = "dashed", colour = role_cols["RT_rv"], linewidth = 0.4)
+  if (nrow(amp)) g <- g + geom_segment(data = amp, aes(x = s, xend = e, y = y, yend = y, alpha = recommended),
+                                       colour = "black", linewidth = 2.2)
+  g + geom_segment(data = ol, aes(x = x0, xend = x1, y = y + ifelse(role == "RT_rv", -0.18, 0.18),
+                                  yend = y + ifelse(role == "RT_rv", -0.18, 0.18), colour = role, alpha = recommended),
+                   arrow = arrow(length = unit(0.12, "cm"), type = "closed"), linewidth = 0.9) +
+    scale_fill_manual(values = c("grey70", "grey85"), guide = "none") +
+    scale_colour_manual(values = role_cols) +
+    scale_alpha_manual(values = c(`TRUE` = 1, `FALSE` = 0.45), guide = "none") +
+    scale_y_continuous(breaks = -(1:nopt), labels = paste("set", 1:nopt)) +
+    scale_x_continuous(labels = comma, limits = c(1, L)) +
+    labs(title = sprintf("%s (%s, %s nt)", tr$gene, tr$accession, comma(L)), x = "transcript position (nt)", y = NULL, colour = NULL) +
+    theme(legend.position = "bottom")
+}
+for (tg in targets$target) {
+  cat("\n\n### ", tg, "\n\n", sep = "")
+  nopt <- sum(summary_t$target == tg)
+  g <- draw_map(tg)
+  if (is.null(g)) { cat("No options passed.\n"); next }
+  print(g + theme(plot.margin = margin(4, 4, 4, 4)))
+  s <- summary_t %>% filter(target == tg)
+  cols <- intersect(c("set_id", "recommended", "specificity", "amplicon_bp", "amplicon_region", "exon_junction",
+                      "gDNA_product_bp", "cDNA_length", "RT_gap_nt", "isoforms_detected_by_set", "isoforms_amplified",
+                      "n_warnings"), names(s))
+  cat(tbl(s[, cols]))
+}
+```
+
+## Oligo QC
+
+Structure energies are ΔG at 37 °C (kcal/mol); dashed lines are the warning
+thresholds from the config. Anything forming a structure that melts at or above
+`r P[["qc.structure_tm_fail"]]` °C was removed before ranking.
+
+```{r qc_dg, fig.height=4.2}
+if (nrow(oligos)) {
+  thr <- tibble(metric = c("hairpin_dG", "self_dimer_dG", "self_dimer_3p_dG"),
+                thr = c(num("qc.hairpin_dg_warn"), num("qc.dimer_dg_warn"), num("qc.dimer_3prime_dg_warn")))
+  oligos %>% select(name, gene, role, recommended, hairpin_dG, self_dimer_dG, self_dimer_3p_dG) %>%
+    pivot_longer(c(hairpin_dG, self_dimer_dG, self_dimer_3p_dG), names_to = "metric", values_to = "dG") %>%
+    ggplot(aes(dG, gene, colour = role, shape = recommended)) +
+    geom_vline(data = thr, aes(xintercept = thr), linetype = "dashed", colour = "firebrick") +
+    geom_point(alpha = 0.8, size = 2, position = position_jitter(height = 0.15, seed = 2)) +
+    facet_wrap(~metric, scales = "free_x") +
+    scale_colour_manual(values = role_cols) + scale_shape_manual(values = c(`TRUE` = 16, `FALSE` = 1)) +
+    labs(x = "ΔG (kcal/mol)", y = NULL)
+}
+```
+
+```{r qc_gc, fig.height=3.2}
+if (nrow(oligos)) {
+  ggplot(oligos, aes(GC, length, colour = role)) + geom_point(alpha = 0.7) +
+    scale_colour_manual(values = role_cols) + labs(x = "GC (%)", y = "length (nt)", title = "Length vs GC")
+}
+```
+
+## Specificity
+
+In-silico PCR against the local genome + RefSeq transcriptome. Classes:
+`target` the input accession, `isoform` another transcript of the same gene,
+`gdna_target` the gene's own genomic locus (a product from contaminating
+gDNA), `off_target_tx` / `off_target_gdna` any other locus (these fail a set).
+
+```{r spec}
+if (nrow(prods)) {
+  cnt <- prods %>% count(set_id, class) %>% pivot_wider(names_from = class, values_from = n, values_fill = 0)
+  tbl(cnt)
+} else cat("No products recorded (screen off, or RT-only designs).")
+```
+
+```{r offtarget}
+if (nrow(prods) && any(grepl("off_target", prods$class))) {
+  cat("<h4>Off-target products</h4>")
+  tbl(prods %>% filter(grepl("off_target", class)) %>% select(set_id, subject, gene, size, primers, mismatches))
+}
+```
+
+## Pooled-RT cross-check
+
+```{r pool, fig.height=3.5}
+if (nrow(pool)) {
+  print(ggplot(pool, aes(dimer_3p_dG, fill = reaction)) + geom_histogram(bins = 40, alpha = 0.8) +
+    geom_vline(xintercept = num("qc.dimer_3prime_dg_warn"), linetype = "dashed", colour = "firebrick") +
+    labs(x = "3'-anchored dimer ΔG (kcal/mol)", y = "oligo pairs",
+         title = "All cross-target oligo pairings that share a reaction"))
+  bad <- pool %>% filter(conflict)
+  if (nrow(bad)) { cat("<h4>Conflicting pairings</h4>"); tbl(bad) } else cat("No conflicting pairings.")
+} else cat("No pooled RT primers in this run.")
+```
+
+## Warnings
+
+```{r warnings}
+w <- summary_t %>% filter(n_warnings > 0) %>% select(set_id, recommended, specificity, warnings)
+if (nrow(w)) tbl(w) else cat("No warnings.")
+```
+
+Warning codes: `HAIRPIN`, `SELF_DIMER(_3P)`, `PAIR_DIMER(_3P)`, `RT_QPCR_DIMER(_3P)` structure ΔG
+below threshold; `G_RUN` ≥4 G in a primer; `PQS_AMPLICON` / `PQS_RT_PATH` / `PQS_AT_SITE` a
+G-quadruplex motif in the amplicon, in the RNA the RT must read through, or at the RT binding site;
+`GDNA_PRODUCT` amplifies the gene's genomic locus; `ISOFORM_SIZE` other isoforms give a different-size
+product; `RT_OFFTARGET_SITES` the RT primer can prime on other genes' transcripts; `POOL_DIMER`
+conflicts with another target's recommended oligos.
+
+## Design log
+
+```{r dlog}
+keep <- intersect(c("target", "mode", "fw_candidates", "rv_candidates", "pairs_possible", "pairs_evaluated",
+                    "pairs_passing", "rt_candidates", "sets_possible", "sets_evaluated", "sets_screened",
+                    "sets_failed_specificity", "options_delivered",
+                    "seconds", "error"), names(dlog))
+tbl(dlog[, keep])
+```

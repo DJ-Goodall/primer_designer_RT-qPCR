@@ -1,0 +1,10 @@
+07:41:35 INFO    BCL2_NM_000633: mapped, 3 exons, chr18:63123346-63319769- (0s)
+07:41:35 INFO    HRAS_NM_005343: mapped, 6 exons, chr11:532242-534376- (0s)
+07:41:35 INFO    KRAS_NM_004985: mapped, 5 exons, chr12:25205246-25250929- (0s)
+07:41:35 INFO    KIT_NM_000222: mapped, 21 exons, chr4:54657957-54740715+ (0s)
+07:41:35 INFO    MYC_NM_002467: mapped, 3 exons, chr8:127736231-127742951+ (0s)
+07:41:35 INFO    VEGFA_NM_001025366: mapped, 8 exons, chr6:43770211-43786487+ (0s)
+07:41:36 INFO    BLAST: 16 new primer(s) against human
+07:41:51 INFO    BLAST: 51030 alignments parsed, 532 primable, 938 resolved by sequence lookup
+07:41:51 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\Hubrecht_postdoc\Bioinformatics\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_ct2t9eyq\fetch_batch.txt -outfmt %s
+07:41:53 INFO    pooled RT: 3 conflicting pairing(s); qPCR Tm 56.04-65.33 C

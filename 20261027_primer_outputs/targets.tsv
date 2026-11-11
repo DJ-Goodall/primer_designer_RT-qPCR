@@ -1,0 +1,7 @@
+target	gene	accession	length	design	options_requested	options_delivered	CDS	CDS_source	exon_map	n_exons	locus	qpcr_region	rt_region	notes	description
+HRAS_NM_005343	HRAS	NM_005343.4	1070	RT + qPCR	5	5	215-784	longest ORF	mapped	6	chr11:532242-534376(-)				NM_005343.4 Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 1, mRNA
+KIT_NM_000222	KIT	NM_000222.3	5147	RT + qPCR	5	5	59-2989	longest ORF	mapped	21	chr4:54657957-54740715(+)				NM_000222.3 Homo sapiens KIT proto-oncogene, receptor tyrosine kinase (KIT), transcript variant 1, mRNA
+KRAS_NM_004985	KRAS	NM_004985.5	5306	RT + qPCR	5	5	191-757	longest ORF	mapped	5	chr12:25205246-25250929(-)				NM_004985.5 Homo sapiens KRas proto-oncogene, GTPase (KRAS), transcript variant b, mRNA
+VEGFA_NM_001025366	VEGFA	NM_001025366.3	3660	RT + qPCR	5	5	1037-1735	longest ORF	mapped	8	chr6:43770211-43786487(+)				NM_001025366.3 Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA
+BCL2_NM_000633	BCL2	NM_000633.3	6881	qPCR only	5	5	883-1602	longest ORF	mapped	3	chr18:63123346-63319769(-)				NM_000633.3 Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA
+MYC_NM_002467	MYC	NM_002467.6	3721	qPCR only	5	5	409-1728	longest ORF	mapped	3	chr8:127736231-127742951(+)				NM_002467.6 Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 1, mRNA

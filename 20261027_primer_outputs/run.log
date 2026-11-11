@@ -1,0 +1,37 @@
+18:20:33 INFO    rtqpcr_designer 0.1.0 -> C:\Users\Danie\Documents\GitHub\Hubrecht_postdoc\Bioinformatics\primer_designer_RT-qPCR\20261027_primer_outputs
+18:20:33 INFO    6 target(s): HRAS_NM_005343 [linked], KIT_NM_000222 [linked], KRAS_NM_004985 [linked], VEGFA_NM_001025366 [linked], BCL2_NM_000633 [qpcr], MYC_NM_002467 [qpcr]
+18:20:33 INFO    HRAS_NM_005343: mapped, 6 exons, chr11:532242-534376- (0s)
+18:20:33 INFO    KIT_NM_000222: mapped, 21 exons, chr4:54657957-54740715+ (0s)
+18:20:33 INFO    KRAS_NM_004985: mapped, 5 exons, chr12:25205246-25250929- (0s)
+18:20:33 INFO    VEGFA_NM_001025366: mapped, 8 exons, chr6:43770211-43786487+ (0s)
+18:20:33 INFO    BCL2_NM_000633: mapped, 3 exons, chr18:63123346-63319769- (0s)
+18:20:33 INFO    MYC_NM_002467: mapped, 3 exons, chr8:127736231-127742951+ (0s)
+18:20:43 INFO    HRAS_NM_005343: 4000 ranked candidate set(s) (9s)
+18:20:54 INFO    VEGFA_NM_001025366: 4000 ranked candidate set(s) (20s)
+18:20:55 INFO    BCL2_NM_000633: 3000 ranked candidate set(s) (11s)
+18:21:03 INFO    MYC_NM_002467: 3000 ranked candidate set(s) (9s)
+18:21:03 INFO    KRAS_NM_004985: 4000 ranked candidate set(s) (29s)
+18:21:21 INFO    KIT_NM_000222: 4000 ranked candidate set(s) (47s)
+18:21:22 INFO    specificity round 1: 76 set(s), 198 oligo(s)
+18:21:22 INFO    specificity round 2: 13 set(s), 39 oligo(s)
+18:21:23 INFO    specificity round 3: 14 set(s), 42 oligo(s)
+18:21:23 INFO    specificity round 4: 13 set(s), 39 oligo(s)
+18:21:23 INFO    specificity round 5: 13 set(s), 39 oligo(s)
+18:21:24 INFO    specificity round 6: 4 set(s), 12 oligo(s)
+18:21:24 INFO    specificity round 7: 4 set(s), 12 oligo(s)
+18:21:24 INFO    BLAST: 3 new primer(s) against human
+18:21:25 INFO    BLAST: 2463 alignments parsed, 124 primable, 570 resolved by sequence lookup
+18:21:25 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\Hubrecht_postdoc\Bioinformatics\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_k49g31_9\fetch_batch.txt -outfmt %s
+18:21:26 INFO    specificity round 8: 4 set(s), 12 oligo(s)
+18:21:26 INFO    BLAST: 1 new primer(s) against human
+18:21:27 INFO    BLAST: 294 alignments parsed, 42 primable, 72 resolved by sequence lookup
+18:21:27 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\Hubrecht_postdoc\Bioinformatics\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_tc4l92cl\fetch_batch.txt -outfmt %s
+18:21:28 INFO    specificity round 9: 4 set(s), 12 oligo(s)
+18:21:28 INFO    specificity round 10: 4 set(s), 12 oligo(s)
+18:21:28 INFO    BLAST: 3 new primer(s) against human
+18:21:30 INFO    BLAST: 1944 alignments parsed, 169 primable, 638 resolved by sequence lookup
+18:21:30 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\Hubrecht_postdoc\Bioinformatics\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_cr7m70ax\fetch_batch.txt -outfmt %s
+18:21:34 INFO    recommended qPCR primers: Tm 59.1-61.0 C (spread 1.9 C)
+18:21:35 INFO    wrote primer_designs.xlsx and 9 TSV tables
+18:21:56 INFO    report: QC_report.html
+18:21:56 INFO    done in 83s

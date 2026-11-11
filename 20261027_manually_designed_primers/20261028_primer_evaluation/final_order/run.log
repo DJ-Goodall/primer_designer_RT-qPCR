@@ -1,0 +1,7 @@
+14:09:11 INFO    BCL2_NM_000633: mapped, 3 exons, chr18:63123346-63319769- (0s)
+14:09:11 INFO    HRAS_NM_005343: mapped, 6 exons, chr11:532242-534376- (0s)
+14:09:11 INFO    KRAS_NM_004985: mapped, 5 exons, chr12:25205246-25250929- (0s)
+14:09:11 INFO    KIT_NM_000222: mapped, 21 exons, chr4:54657957-54740715+ (0s)
+14:09:11 INFO    MYC_NM_002467: mapped, 3 exons, chr8:127736231-127742951+ (0s)
+14:09:11 INFO    VEGFA_NM_001025366: mapped, 8 exons, chr6:43770211-43786487+ (0s)
+14:09:11 INFO    pooled RT: 6 conflicting pairing(s); qPCR Tm 59.74-60.76 C

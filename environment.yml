@@ -1,0 +1,37 @@
+# Create with:
+#   conda env create -f environment.yml
+#   conda activate rtqpcr-primers
+#
+# NCBI BLAST+ is not in the environment: bioconda publishes no Windows build.
+# Install it separately (https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/)
+# so that `blastn` and `blastdbcmd` are on PATH, or point `blast.bin_dir` in the
+# config at its bin/ folder.
+#
+# All DNA thermodynamics (Tm, hairpins, dimers, 3' end stability) come from
+# primer3-py, the same nearest-neighbour engine primer3 uses to pick primers,
+# so the numbers that rank a primer and the numbers reported for it agree.
+name: rtqpcr-primers
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - biopython>=1.83     # FASTA I/O
+  - pandas>=2.0
+  - numpy>=1.26
+  - pyyaml>=6.0         # config
+  - xlsxwriter>=3.1     # formatted xlsx output
+  - openpyxl>=3.1       # reading the xlsx back into pandas
+  - pytest>=8.0
+  # QC report (report/render_report.R)
+  - r-base=4.4
+  - r-rmarkdown
+  - r-knitr
+  - r-ggplot2
+  - r-dplyr
+  - r-tidyr
+  - r-readr
+  - r-scales
+  - pandoc
+  - pip
+  - pip:
+      - primer3-py>=2.0  # primer picking + Tm, hairpin, dimer, end stability
