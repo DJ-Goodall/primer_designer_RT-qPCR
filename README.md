@@ -13,7 +13,8 @@ targets/<TARGET>/<name>.fasta  ──►  <YYYYMMDD>_primer_outputs/
                                       run.log, config_used.yaml
 ```
 
-The `targets/` folder is only read, never written.
+The pipeline only reads `targets/`. New targets are added with
+`fetch_targets` (see [Adding targets](#adding-targets)) or by hand.
 
 ## Setup (once)
 
@@ -35,10 +36,57 @@ checksums. To rebuild it:
 python ../barcode_designer/scripts/build_blast_db.py --db-dir databases/blast
 ```
 
+## Adding targets
+
+To fetch a gene's major transcript from NCBI by its gene symbol:
+
+```bash
+python -m rtqpcr_designer.fetch_targets TGFBR2 SMARCAL1
+```
+
+The transcript is chosen by rule, never by guesswork:
+
+1. `--accession GENE=NM_...` if given;
+2. otherwise the **MANE Select** transcript, the single representative
+   transcript per human protein-coding gene that NCBI and Ensembl agree on;
+3. otherwise the **RefSeq Select** transcript.
+
+A gene with neither is skipped, and its RefSeq transcripts are listed so you can
+pick one with `--accession`. Each gene gets `targets/<GENE>_<accession>/` with:
+
+- `<GENE>.fasta`: NCBI's FASTA, byte for byte;
+- `<GENE>.dna`: a SnapGene file with the GenBank annotation (CDS, exons, signal
+  peptide, sites, polyA);
+- `source.json`: the accession, the selection rule, the gene's other transcripts,
+  the retrieval date and the NCBI URLs.
+
+The script also checks that the accession and version are in the local BLAST
+database. If they are not, the specificity screen would report
+`TARGET_NOT_DETECTED`. At the end it prints the folder names to add to the
+config.
+
+Options:
+
+- `--list`: show the transcripts and the choice without writing anything.
+- `--force`: overwrite an existing folder whose FASTA differs. This also replaces
+  its `.dna` file and any primers annotated in it.
+- `--taxon`: another species (default 9606, human).
+- `--no-db-check`: skip the BLAST database check.
+
+Set `NCBI_API_KEY` to raise NCBI's rate limit. Sources: NCBI Datasets v2 (gene
+product report, which carries the MANE/RefSeq Select flag) and E-utilities
+efetch.
+
+MANE Select is a sensible default but not always the isoform you want. VEGFA's
+MANE Select is NM_003376 (variant 2), whereas the hand-picked
+`VEGFA_NM_001025366` is variant 1. If you need several isoforms, check that the
+amplicon lies in exons all of them share: the `isoforms_amplified` column lists
+which transcripts each pair detects.
+
 ## Running
 
 1. Put each target's **mRNA** sequence (e.g. the RefSeq `NM_` record) in its own
-   folder under `targets/`, with one FASTA per folder.
+   folder under `targets/`, with one FASTA per folder (`fetch_targets` does this).
 2. Edit `config/config.yaml` (or a copy of it) and list the folder names under
    `rt_targets` and/or `qpcr_targets`.
 3. Run:
