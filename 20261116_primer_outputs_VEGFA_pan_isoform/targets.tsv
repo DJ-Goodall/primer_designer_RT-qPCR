@@ -1,0 +1,2 @@
+target	gene	accession	length	design	options_requested	options_delivered	CDS	CDS_source	exon_map	n_exons	locus	qpcr_region	rt_region	notes	description
+VEGFA_NM_001025366	VEGFA	NM_001025366.3	3660	qPCR only	5	5	1037-1735	longest ORF	mapped	8	chr6:43770211-43786487(+)	1103-1458			NM_001025366.3 Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA

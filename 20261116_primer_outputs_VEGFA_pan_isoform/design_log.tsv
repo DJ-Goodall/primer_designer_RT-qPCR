@@ -1,0 +1,2 @@
+target	mode	fw_candidates	rv_candidates	primer3_fw	primer3_rv	pairs_possible	pairs_evaluated	pairs_passing	ranked_sets	seconds	sets_screened	sets_failed_specificity	options_delivered
+VEGFA_NM_001025366	qpcr	171	181	considered 2226, GC content failed 796, low tm 733, high tm 416, high hairpin stability 85, ok 171	considered 2195, GC content failed 801, low tm 719, high tm 393, high hairpin stability 71, ok 181	2450	2450	2450	2450	1.9	11	0	5

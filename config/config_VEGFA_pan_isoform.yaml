@@ -1,0 +1,20 @@
+# VEGFA qPCR redesign (2026-11-16).
+# The ordered dg059/dg060 pair only detects VEGF-A206 (dg059 sits in exon 6b).
+# New pair restricted to constitutive exons 2-5 (NM_001025366 1103-1458), so it
+# detects all VEGFA isoforms and lies upstream of the existing RT primer
+# dg058_VEGFA_RT_rv (1854-1883, exon 8, binds all VEGFA transcripts).
+run:
+  name: VEGFA_pan_isoform
+  n_options: 5
+
+qpcr_targets:
+  - VEGFA_NM_001025366
+
+rt_targets: []
+
+targets:
+  VEGFA_NM_001025366:
+    qpcr_region: [1103, 1458]
+
+blast:
+  word_size: 7

@@ -1,0 +1,6 @@
+n_targets: 1
+pool_conflicts_in_recommended: 0
+qpcr_tm_min: 59.53
+qpcr_tm_max: 59.89
+qpcr_tm_spread: 0.36
+qpcr_tm_mean: 59.71

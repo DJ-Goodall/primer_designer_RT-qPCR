@@ -1,0 +1,14 @@
+13:55:44 INFO    rtqpcr_designer 0.1.0 -> C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\20261116_primer_outputs_VEGFA_pan_isoform
+13:55:44 INFO    1 target(s): VEGFA_NM_001025366 [qpcr]
+13:55:44 INFO    VEGFA_NM_001025366: mapped, 8 exons, chr6:43770211-43786487+ (0s)
+13:55:46 INFO    VEGFA_NM_001025366: 2450 ranked candidate set(s) (2s)
+13:55:46 INFO    specificity round 1: 11 set(s), 22 oligo(s)
+13:55:46 INFO    BLAST: 22 new primer(s) against human
+13:56:02 INFO    BLAST: 155432 alignments parsed, 4001 primable, 11333 resolved by sequence lookup
+13:56:02 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_qk5444gr\fetch_batch.txt -outfmt %s
+13:56:02 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_qk5444gr\fetch_batch.txt -outfmt %s
+13:56:03 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_qk5444gr\fetch_batch.txt -outfmt %s
+13:56:03 INFO    recommended qPCR primers: Tm 59.5-59.9 C (spread 0.4 C)
+13:56:04 INFO    wrote primer_designs.xlsx and 9 TSV tables
+13:56:14 INFO    report: QC_report.html
+13:56:14 INFO    done in 30s
