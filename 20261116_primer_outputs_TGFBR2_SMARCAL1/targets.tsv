@@ -1,0 +1,3 @@
+target	gene	accession	length	design	options_requested	options_delivered	CDS	CDS_source	exon_map	n_exons	locus	qpcr_region	rt_region	notes	description
+TGFBR2_NM_003242	TGFBR2	NM_003242.6	4530	RT + qPCR	5	5	284-1987	longest ORF	mapped	7	chr3:30606601-30694142(+)				NM_003242.6 Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 2, mRNA
+SMARCAL1_NM_014140	SMARCAL1	NM_014140.4	3201	RT + qPCR	5	5	261-3125	longest ORF	mapped	18	chr2:216412484-216483053(+)				NM_014140.4 Homo sapiens SNF2 related chromatin remodeling annealing helicase 1 (SMARCAL1), transcript variant 1, mRNA

@@ -1,0 +1,38 @@
+{
+  "gene": "SMARCAL1",
+  "gene_id": "50485",
+  "description": "SNF2 related chromatin remodeling annealing helicase 1",
+  "taxon": "Homo sapiens",
+  "accession": "NM_014140.4",
+  "selection": "MANE Select",
+  "title": "NM_014140.4 Homo sapiens SNF2 related chromatin remodeling annealing helicase 1 (SMARCAL1), transcript variant 1, mRNA",
+  "length": 3201,
+  "cds": "261-3125",
+  "n_exons": 18,
+  "ensembl_transcript": "ENST00000357276.9",
+  "genbank_keywords": [
+    "RefSeq",
+    "MANE Select"
+  ],
+  "retrieved_utc": "2026-11-16T13:25:00+00:00",
+  "tool": "rtqpcr_designer.fetch_targets 0.1.0",
+  "sources": {
+    "transcripts": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/SMARCAL1/taxon/9606/product_report",
+    "fasta": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014140.4&rettype=fasta&retmode=text",
+    "genbank": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014140.4&rettype=gb&retmode=text"
+  },
+  "all_transcripts": [
+    {
+      "accession": "NM_001127207.2",
+      "name": "transcript variant 2",
+      "length": 3070,
+      "select": null
+    },
+    {
+      "accession": "NM_014140.4",
+      "name": "transcript variant 1",
+      "length": 3201,
+      "select": "MANE Select"
+    }
+  ]
+}

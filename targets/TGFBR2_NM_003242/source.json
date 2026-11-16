@@ -1,0 +1,128 @@
+{
+  "gene": "TGFBR2",
+  "gene_id": "7048",
+  "description": "transforming growth factor beta receptor 2",
+  "taxon": "Homo sapiens",
+  "accession": "NM_003242.6",
+  "selection": "MANE Select",
+  "title": "NM_003242.6 Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 2, mRNA",
+  "length": 4530,
+  "cds": "284-1987",
+  "n_exons": 7,
+  "ensembl_transcript": "ENST00000295754.10",
+  "genbank_keywords": [
+    "RefSeq",
+    "MANE Select"
+  ],
+  "retrieved_utc": "2026-11-16T13:24:57+00:00",
+  "tool": "rtqpcr_designer.fetch_targets 0.1.0",
+  "sources": {
+    "transcripts": "https://api.ncbi.nlm.nih.gov/datasets/v2/gene/symbol/TGFBR2/taxon/9606/product_report",
+    "fasta": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_003242.6&rettype=fasta&retmode=text",
+    "genbank": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_003242.6&rettype=gb&retmode=text"
+  },
+  "all_transcripts": [
+    {
+      "accession": "NM_001024847.3",
+      "name": "transcript variant 1",
+      "length": 4605,
+      "select": null
+    },
+    {
+      "accession": "NM_001407126.1",
+      "name": "transcript variant 3",
+      "length": 4713,
+      "select": null
+    },
+    {
+      "accession": "NM_001407127.1",
+      "name": "transcript variant 4",
+      "length": 4638,
+      "select": null
+    },
+    {
+      "accession": "NM_001407128.1",
+      "name": "transcript variant 5",
+      "length": 4799,
+      "select": null
+    },
+    {
+      "accession": "NM_001407129.1",
+      "name": "transcript variant 6",
+      "length": 4499,
+      "select": null
+    },
+    {
+      "accession": "NM_001407130.1",
+      "name": "transcript variant 7",
+      "length": 4527,
+      "select": null
+    },
+    {
+      "accession": "NM_001407132.1",
+      "name": "transcript variant 8",
+      "length": 4391,
+      "select": null
+    },
+    {
+      "accession": "NM_001407133.1",
+      "name": "transcript variant 9",
+      "length": 4708,
+      "select": null
+    },
+    {
+      "accession": "NM_001407134.1",
+      "name": "transcript variant 10",
+      "length": 4586,
+      "select": null
+    },
+    {
+      "accession": "NM_001407135.1",
+      "name": "transcript variant 11",
+      "length": 4633,
+      "select": null
+    },
+    {
+      "accession": "NM_001407136.1",
+      "name": "transcript variant 12",
+      "length": 4718,
+      "select": null
+    },
+    {
+      "accession": "NM_001407137.1",
+      "name": "transcript variant 13",
+      "length": 4245,
+      "select": null
+    },
+    {
+      "accession": "NM_001407138.1",
+      "name": "transcript variant 14",
+      "length": 4170,
+      "select": null
+    },
+    {
+      "accession": "NM_001407139.1",
+      "name": "transcript variant 15",
+      "length": 3660,
+      "select": null
+    },
+    {
+      "accession": "NM_003242.6",
+      "name": "transcript variant 2",
+      "length": 4530,
+      "select": "MANE Select"
+    },
+    {
+      "accession": "XM_047448787.1",
+      "name": "transcript variant X1",
+      "length": 11953,
+      "select": null
+    },
+    {
+      "accession": "XM_054347666.1",
+      "name": "transcript variant X1",
+      "length": 10889,
+      "select": null
+    }
+  ]
+}

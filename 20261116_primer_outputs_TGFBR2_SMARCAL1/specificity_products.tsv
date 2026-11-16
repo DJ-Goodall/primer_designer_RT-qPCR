@@ -1,0 +1,86 @@
+set_id	target	subject	kind	gene	title	primers	start	end	size	mismatches	tier	class
+TGFBR2_set1	TGFBR2_NM_003242	XM_047448787.1	tx	TGFBR2	PREDICTED: Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant X1, mRNA	fw+rv	9149	9250	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_003242.6	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 2, mRNA	fw+rv	1726	1827	102	0/0	strong	target
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407139.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 15, mRNA	fw+rv	856	957	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407138.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 14, mRNA	fw+rv	1366	1467	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407137.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 13, mRNA	fw+rv	1441	1542	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407136.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 12, mRNA	fw+rv	1914	2015	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407135.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 11, mRNA	fw+rv	1829	1930	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407134.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 10, mRNA	fw+rv	1782	1883	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407133.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 9, mRNA	fw+rv	1904	2005	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407132.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 8, mRNA	fw+rv	1587	1688	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407130.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 7, mRNA	fw+rv	1723	1824	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407129.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 6, mRNA	fw+rv	1695	1796	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407128.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 5, mRNA	fw+rv	1995	2096	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407127.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 4, mRNA	fw+rv	1834	1935	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001407126.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 3, mRNA	fw+rv	1909	2010	102	0/0	strong	isoform
+TGFBR2_set1	TGFBR2_NM_003242	NM_001024847.3	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 1, mRNA	fw+rv	1801	1902	102	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	XM_047448787.1	tx	TGFBR2	PREDICTED: Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant X1, mRNA	fw+rv	7918	8063	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_003242.6	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 2, mRNA	fw+rv	495	640	146	0/0	strong	target
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407139.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 15, mRNA	fw+rv	570	715	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407136.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 12, mRNA	fw+rv	683	828	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407135.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 11, mRNA	fw+rv	598	743	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407134.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 10, mRNA	fw+rv	551	696	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407133.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 9, mRNA	fw+rv	673	818	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407132.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 8, mRNA	fw+rv	356	501	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407130.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 7, mRNA	fw+rv	495	640	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407129.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 6, mRNA	fw+rv	356	501	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407128.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 5, mRNA	fw+rv	764	909	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407127.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 4, mRNA	fw+rv	495	640	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001407126.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 3, mRNA	fw+rv	570	715	146	0/0	strong	isoform
+TGFBR2_set2	TGFBR2_NM_003242	NM_001024847.3	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 1, mRNA	fw+rv	570	715	146	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	XM_047448787.1	tx	TGFBR2	PREDICTED: Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant X1, mRNA	fw+rv	9057	9143	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_003242.6	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 2, mRNA	fw+rv	1634	1720	87	0/0	strong	target
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407138.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 14, mRNA	fw+rv	1274	1360	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407137.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 13, mRNA	fw+rv	1349	1435	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407136.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 12, mRNA	fw+rv	1822	1908	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407135.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 11, mRNA	fw+rv	1737	1823	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407134.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 10, mRNA	fw+rv	1690	1776	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407133.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 9, mRNA	fw+rv	1812	1898	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407132.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 8, mRNA	fw+rv	1495	1581	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407130.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 7, mRNA	fw+rv	1634	1717	84	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407129.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 6, mRNA	fw+rv	1603	1689	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407128.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 5, mRNA	fw+rv	1903	1989	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407127.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 4, mRNA	fw+rv	1742	1828	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001407126.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 3, mRNA	fw+rv	1817	1903	87	0/0	strong	isoform
+TGFBR2_set3	TGFBR2_NM_003242	NM_001024847.3	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 1, mRNA	fw+rv	1709	1795	87	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	XM_047448787.1	tx	TGFBR2	PREDICTED: Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant X1, mRNA	fw+rv	7947	8070	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_003242.6	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 2, mRNA	fw+rv	524	647	124	0/0	strong	target
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407139.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 15, mRNA	fw+rv	599	722	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407136.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 12, mRNA	fw+rv	712	835	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407135.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 11, mRNA	fw+rv	627	750	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407134.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 10, mRNA	fw+rv	580	703	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407133.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 9, mRNA	fw+rv	702	825	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407132.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 8, mRNA	fw+rv	385	508	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407130.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 7, mRNA	fw+rv	524	647	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407129.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 6, mRNA	fw+rv	385	508	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407128.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 5, mRNA	fw+rv	793	916	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407127.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 4, mRNA	fw+rv	524	647	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001407126.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 3, mRNA	fw+rv	599	722	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	NM_001024847.3	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 1, mRNA	fw+rv	599	722	124	0/0	strong	isoform
+TGFBR2_set4	TGFBR2_NM_003242	chr15	genome			fw+fw	94272293	94273777	1485	3/3	weak	off_target_gdna
+TGFBR2_set5	TGFBR2_NM_003242	XM_047448787.1	tx	TGFBR2	PREDICTED: Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant X1, mRNA	fw+rv	9025	9142	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_003242.6	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 2, mRNA	fw+rv	1602	1719	118	0/0	strong	target
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407138.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 14, mRNA	fw+rv	1242	1359	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407137.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 13, mRNA	fw+rv	1317	1434	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407136.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 12, mRNA	fw+rv	1790	1907	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407135.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 11, mRNA	fw+rv	1705	1822	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407134.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 10, mRNA	fw+rv	1658	1775	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407133.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 9, mRNA	fw+rv	1780	1897	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407132.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 8, mRNA	fw+rv	1463	1580	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407130.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 7, mRNA	fw+rv	1602	1716	115	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407129.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 6, mRNA	fw+rv	1571	1688	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407128.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 5, mRNA	fw+rv	1871	1988	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407127.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 4, mRNA	fw+rv	1710	1827	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001407126.1	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 3, mRNA	fw+rv	1785	1902	118	0/0	strong	isoform
+TGFBR2_set5	TGFBR2_NM_003242	NM_001024847.3	tx	TGFBR2	Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 1, mRNA	fw+rv	1677	1794	118	0/0	strong	isoform
+SMARCAL1_set1	SMARCAL1_NM_014140	NM_014140.4	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 1, mRNA	fw+rv	2041	2162	122	0/0	strong	target
+SMARCAL1_set1	SMARCAL1_NM_014140	NM_001127207.2	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 2, mRNA	fw+rv	1910	2031	122	0/0	strong	isoform
+SMARCAL1_set2	SMARCAL1_NM_014140	NM_014140.4	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 1, mRNA	fw+rv	1045	1137	93	0/0	strong	target
+SMARCAL1_set2	SMARCAL1_NM_014140	NM_001127207.2	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 2, mRNA	fw+rv	914	1006	93	0/0	strong	isoform
+SMARCAL1_set3	SMARCAL1_NM_014140	NM_014140.4	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 1, mRNA	fw+rv	2100	2248	149	0/0	strong	target
+SMARCAL1_set3	SMARCAL1_NM_014140	NM_001127207.2	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 2, mRNA	fw+rv	1969	2117	149	0/0	strong	isoform
+SMARCAL1_set4	SMARCAL1_NM_014140	NM_014140.4	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 1, mRNA	fw+rv	1571	1690	120	0/0	strong	target
+SMARCAL1_set4	SMARCAL1_NM_014140	NM_001127207.2	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 2, mRNA	fw+rv	1440	1559	120	0/0	strong	isoform
+SMARCAL1_set5	SMARCAL1_NM_014140	NM_014140.4	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 1, mRNA	fw+rv	1959	2053	95	0/0	strong	target
+SMARCAL1_set5	SMARCAL1_NM_014140	NM_001127207.2	tx	SMARCAL1	Homo sapiens SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a like 1 (SMARCAL1), transcript variant 2, mRNA	fw+rv	1828	1922	95	0/0	strong	isoform

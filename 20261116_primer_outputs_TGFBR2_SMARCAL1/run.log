@@ -1,0 +1,24 @@
+14:39:15 INFO    rtqpcr_designer 0.1.0 -> C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\20261116_primer_outputs_TGFBR2_SMARCAL1
+14:39:15 INFO    2 target(s): TGFBR2_NM_003242 [linked], SMARCAL1_NM_014140 [linked]
+14:39:15 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastn.EXE -task megablast -query C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\targets\TGFBR2_NM_003242\TGFBR2.fasta -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -outfmt 6 sacc qstart qend sstart send pident bitscore -perc_identity 97.0 -evalue 1e-10 -num_threads 4
+14:39:16 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_exons_w5q3rmv3\fetch_batch.txt -outfmt %s
+14:39:16 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastn.EXE -task blastn -word_size 11 -ungapped -query C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\targets\TGFBR2_NM_003242\TGFBR2.fasta -subject C:\Users\Danie\AppData\Local\Temp\rtqpcr_exons_w5q3rmv3\locus.fa -outfmt 6 sacc qstart qend sstart send pident bitscore -perc_identity 90 -evalue 1e-4 -strand plus
+14:39:16 INFO    TGFBR2_NM_003242: mapped, 7 exons, chr3:30606601-30694142+ (1s)
+14:39:16 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastn.EXE -task megablast -query C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\targets\SMARCAL1_NM_014140\SMARCAL1.fasta -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -outfmt 6 sacc qstart qend sstart send pident bitscore -perc_identity 97.0 -evalue 1e-10 -num_threads 4
+14:39:17 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_exons_vt3u7a2b\fetch_batch.txt -outfmt %s
+14:39:17 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastn.EXE -task blastn -word_size 11 -ungapped -query C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\targets\SMARCAL1_NM_014140\SMARCAL1.fasta -subject C:\Users\Danie\AppData\Local\Temp\rtqpcr_exons_vt3u7a2b\locus.fa -outfmt 6 sacc qstart qend sstart send pident bitscore -perc_identity 90 -evalue 1e-4 -strand plus
+14:39:17 INFO    SMARCAL1_NM_014140: mapped, 18 exons, chr2:216412484-216483053+ (1s)
+14:39:29 INFO    SMARCAL1_NM_014140: 4000 ranked candidate set(s) (11s)
+14:39:32 INFO    TGFBR2_NM_003242: 4000 ranked candidate set(s) (14s)
+14:39:32 INFO    specificity round 1: 30 set(s), 90 oligo(s)
+14:39:32 INFO    BLAST: 90 new primer(s) against human
+14:40:31 INFO    BLAST: 875132 alignments parsed, 11055 primable, 24148 resolved by sequence lookup
+14:40:31 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_je5gfbtp\fetch_batch.txt -outfmt %s
+14:40:31 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_je5gfbtp\fetch_batch.txt -outfmt %s
+14:40:32 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_je5gfbtp\fetch_batch.txt -outfmt %s
+14:40:32 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_je5gfbtp\fetch_batch.txt -outfmt %s
+14:40:33 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\human -entry_batch C:\Users\Danie\AppData\Local\Temp\rtqpcr_blast_je5gfbtp\fetch_batch.txt -outfmt %s
+14:40:33 INFO    recommended qPCR primers: Tm 60.0-60.3 C (spread 0.4 C)
+14:40:34 INFO    wrote primer_designs.xlsx and 9 TSV tables
+14:40:39 INFO    report: QC_report.html
+14:40:39 INFO    done in 84s

@@ -1,0 +1,17 @@
+# Linked RT + qPCR sets for TGFBR2 and SMARCAL1 (2026-11-16).
+# Targets fetched with: python -m rtqpcr_designer.fetch_targets TGFBR2 SMARCAL1
+# (MANE Select transcripts NM_003242.6 and NM_014140.4).
+run:
+  name: TGFBR2_SMARCAL1
+  n_options: 5
+
+rt_targets:
+  - TGFBR2_NM_003242
+  - SMARCAL1_NM_014140
+
+qpcr_targets:
+  - TGFBR2_NM_003242
+  - SMARCAL1_NM_014140
+
+blast:
+  word_size: 7   # Primer-BLAST sensitivity
