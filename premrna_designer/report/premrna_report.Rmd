@@ -1,0 +1,205 @@
+---
+title: "Pre-mRNA RT-qPCR primer design QC report"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: flatly
+    self_contained: true
+params:
+  out_dir: "."
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 10, dpi = 110)
+suppressPackageStartupMessages({
+  library(dplyr); library(tidyr); library(readr); library(ggplot2); library(scales)
+})
+rd <- function(name) {
+  f <- file.path(params$out_dir, paste0(name, ".tsv"))
+  if (!file.exists(f) || file.size(f) < 3) return(tibble())
+  read_tsv(f, show_col_types = FALSE, guess_max = 10000)
+}
+summary_t <- rd("summary"); oligos <- rd("oligos"); exons <- rd("exons")
+targets <- rd("targets"); pool <- rd("pool_crosscheck"); prods <- rd("specificity_products")
+dlog <- rd("design_log"); params_t <- rd("parameters"); order_t <- rd("recommended_order")
+P <- setNames(params_t$value, params_t$parameter)
+num <- function(k) as.numeric(P[[k]])
+role_cols <- c(qPCR_fw = "#1b9e77", qPCR_rv = "#d95f02", RT_rv = "#7570b3")
+theme_set(theme_minimal(base_size = 11) + theme(panel.grid.minor = element_blank()))
+tbl <- function(df, ...) knitr::kable(df, ..., format = "html", table.attr = "class='table table-condensed'")
+```
+
+**These primers detect unspliced pre-mRNA, not mature mRNA.** The amplicon of a
+boundary set starts in an exon and ends in the intron after it, so it exists
+only until that intron is removed.
+
+**They also amplify genomic DNA**, which has the same sequence here. DNase-treat
+the RNA and run a no-RT control for every sample.
+
+Run folder: **`r basename(params$out_dir)`**  
+Run date: `r P[["_run.date"]]` · pipeline: `premrna_designer` `r P[["_run.version"]]` · QC code: `rtqpcr_designer` `r P[["_run.qc_code_version"]]`
+
+## Recommended set per target
+
+One set per gene, chosen so that its RT primer can share one RT reaction with
+the other pre-mRNA RT primers and with the existing mature-mRNA sets.
+
+```{r recommended}
+if (nrow(order_t)) tbl(order_t) else cat("No designs.")
+```
+
+```{r rec_summary}
+if (nrow(summary_t)) {
+  tbl(summary_t %>% filter(recommended) %>%
+        select(set_id, assay, intron, nt_transcribed_at_amplicon_end, amplicon_bp, curated_isoforms_with_this_exon,
+               mature_RNA_products, mature_mRNA_partner_set, n_warnings, warnings))
+}
+```
+
+`nt_transcribed_at_amplicon_end` is how far the polymerase must travel from the
+transcript start before the amplicon exists: the smaller, the sooner the signal
+follows a change in transcription.
+
+## Targets
+
+```{r targets}
+tbl(targets %>% select(target, gene, accession, premRNA_length, n_exons, locus, options_requested, options_delivered, notes))
+```
+
+## Boundary maps
+
+Each panel shows one splice donor: exon (blue) to the left of 0, intron (grey
+line) to the right. Arrows are primers with the 3' end at the arrowhead; the
+black bar is the amplicon. The recommended set is in full colour.
+
+```{r maps, results="asis"}
+draw_map <- function(ol, sm, site, title) {
+  b <- site$premRNA_end
+  ol <- ol %>% mutate(y = -match(option, sort(unique(option))),
+                      x0 = ifelse(role == "qPCR_fw", premRNA_start, premRNA_end) - b,
+                      x1 = ifelse(role == "qPCR_fw", premRNA_end, premRNA_start) - b,
+                      off = ifelse(role == "qPCR_fw", 0.15, -0.15))
+  amp <- ol %>% filter(role != "RT_rv") %>% group_by(y, recommended) %>%
+    summarise(s = min(premRNA_start) - b, e = max(premRNA_end) - b, .groups = "drop")
+  lo <- min(ol$premRNA_start) - b - 15; hi <- max(ol$premRNA_end) - b + 15
+  labs_y <- ol %>% distinct(y, option) %>% arrange(desc(y))
+  g <- ggplot()
+  if (lo < 0) g <- g + annotate("rect", xmin = max(lo, site$premRNA_start - b), xmax = 0.5, ymin = 0.3, ymax = 0.7, fill = "#4a6fa5") +
+      geom_vline(xintercept = 0.5, linetype = "dotted", colour = "grey40")
+  g + annotate("segment", x = max(0.5, lo), xend = hi, y = 0.5, yend = 0.5, colour = "grey55", linewidth = 1) +
+    geom_segment(data = amp, aes(x = s, xend = e, y = y, yend = y, alpha = recommended), linewidth = 1.6) +
+    geom_segment(data = ol, aes(x = x0, xend = x1, y = y + off, yend = y + off, colour = role, alpha = recommended),
+                 arrow = arrow(length = unit(0.12, "cm"), type = "closed"), linewidth = 0.9) +
+    scale_colour_manual(values = role_cols) +
+    scale_alpha_manual(values = c(`TRUE` = 1, `FALSE` = 0.45), guide = "none") +
+    scale_y_continuous(breaks = labs_y$y, labels = paste("set", labs_y$option), limits = c(min(ol$y) - 0.4, 0.9)) +
+    labs(title = title, x = "nt from the exon-intron boundary", y = NULL, colour = NULL) +
+    theme(legend.position = "bottom")
+}
+for (tg in targets$target) {
+  cat("\n\n### ", tg, "\n\n", sep = "")
+  sm <- summary_t %>% filter(target == tg)
+  if (!nrow(sm)) { cat("No options passed.\n"); next }
+  for (n in sort(unique(sm$intron))) {
+    s <- sm %>% filter(intron == n)
+    site <- exons %>% filter(target == tg, exon == n)
+    print(draw_map(oligos %>% filter(set_id %in% s$set_id), s, site,
+                   sprintf("%s: exon %d to intron %d (%s nt intron, %s nt from the transcript start)",
+                           s$gene[1], n, n, comma(s$intron_bp[1]), comma(site$premRNA_end))))
+    cat("\n\n")
+  }
+  cat(tbl(sm %>% select(set_id, recommended, specificity, assay, intron, amplicon_bp, splice_site, RT_gap_nt,
+                        cDNA_length_if_upstream_spliced, curated_isoforms_with_this_exon, n_warnings, warnings)))
+}
+```
+
+## Primer Tm
+
+```{r tm_run, fig.height=3.8}
+if (nrow(oligos)) {
+  qwin <- c(num("design.qpcr_primer.tm.min"), num("design.qpcr_primer.tm.max"))
+  rwin <- c(num("design.rt_primer.tm.min"), num("design.rt_primer.tm.max"))
+  win <- tibble(role = c("qPCR_fw", "qPCR_rv", "RT_rv"), lo = c(qwin[1], qwin[1], rwin[1]), hi = c(qwin[2], qwin[2], rwin[2]))
+  ggplot(oligos, aes(Tm, gene, colour = role, shape = recommended)) +
+    geom_rect(data = win, aes(xmin = lo, xmax = hi, ymin = -Inf, ymax = Inf), inherit.aes = FALSE, fill = "grey85", alpha = 0.5) +
+    geom_point(size = 2.6, alpha = 0.85, position = position_jitter(height = 0.15, width = 0, seed = 1)) +
+    facet_wrap(~role, scales = "free_x") +
+    scale_colour_manual(values = role_cols, guide = "none") +
+    scale_shape_manual(values = c(`TRUE` = 16, `FALSE` = 1)) +
+    labs(x = "Tm (°C, primer3 SantaLucia)", y = NULL, title = "Primer Tm across the run (grey = allowed window)",
+         subtitle = "Same windows as the mature-mRNA pipeline, so both assays run on one thermal program")
+}
+```
+
+## Oligo structure QC
+
+ΔG at 37 °C (kcal/mol); dashed lines are the warning thresholds. Anything with a
+structure melting at or above `r P[["qc.structure_tm_fail"]]` °C was removed before ranking.
+
+```{r qc_dg, fig.height=4.2}
+if (nrow(oligos)) {
+  thr <- tibble(metric = c("hairpin_dG", "self_dimer_dG", "self_dimer_3p_dG"),
+                thr = c(num("qc.hairpin_dg_warn"), num("qc.dimer_dg_warn"), num("qc.dimer_3prime_dg_warn")))
+  oligos %>% select(gene, role, recommended, hairpin_dG, self_dimer_dG, self_dimer_3p_dG) %>%
+    pivot_longer(c(hairpin_dG, self_dimer_dG, self_dimer_3p_dG), names_to = "metric", values_to = "dG") %>%
+    ggplot(aes(dG, gene, colour = role, shape = recommended)) +
+    geom_vline(data = thr, aes(xintercept = thr), linetype = "dashed", colour = "firebrick") +
+    geom_point(alpha = 0.8, size = 2, position = position_jitter(height = 0.15, width = 0, seed = 2)) +
+    facet_wrap(~metric, scales = "free_x") +
+    scale_colour_manual(values = role_cols) + scale_shape_manual(values = c(`TRUE` = 16, `FALSE` = 1)) +
+    labs(x = "ΔG (kcal/mol)", y = NULL)
+}
+```
+
+## Specificity
+
+In-silico PCR against the genome and all RefSeq transcripts. `premrna_target` is
+the intended product, found at the gene's own locus. `mature_rna` (a product on a
+spliced transcript of the gene) and `off_target_*` fail a set.
+
+```{r spec}
+if (nrow(prods)) {
+  tbl(prods %>% count(set_id, class) %>% pivot_wider(names_from = class, values_from = n, values_fill = 0))
+} else cat("No products recorded.")
+```
+
+```{r offtarget}
+if (nrow(prods) && any(prods$class != "premrna_target")) {
+  tbl(prods %>% filter(class != "premrna_target") %>% select(set_id, class, subject, gene, size, primers, mismatches, tier))
+}
+```
+
+## Pooled-RT cross-check
+
+New oligos against each other and against the existing mature sets (`*_mature`).
+
+```{r pool, fig.height=3.5}
+if (nrow(pool)) {
+  print(ggplot(pool, aes(dimer_3p_dG, fill = reaction)) + geom_histogram(bins = 40, alpha = 0.8) +
+    geom_vline(xintercept = num("qc.dimer_3prime_dg_warn"), linetype = "dashed", colour = "firebrick") +
+    labs(x = "3'-anchored dimer ΔG (kcal/mol)", y = "oligo pairs", title = "Oligo pairings that share a reaction"))
+}
+```
+
+```{r pool_bad}
+if (nrow(pool)) {
+  bad <- pool %>% filter(conflict)
+  if (nrow(bad)) tbl(bad, caption = "Conflicting pairings, all options") else cat("No conflicting pairings.")
+}
+```
+
+## Design log
+
+One row per intron examined; introns further downstream were not needed.
+`retained_in` lists RefSeq transcripts that keep part of the
+intron; those bases, and repeats, were closed to primers.
+
+```{r dlog}
+keep <- intersect(c("target", "intron", "assay", "intron_len", "repeat_bases", "retained_in", "fw_candidates",
+                    "rv_candidates", "rt_candidates", "pairs_possible", "pairs_passing", "ranked_sets",
+                    "sets_screened", "sets_failed_specificity", "options_delivered"), names(dlog))
+tbl(dlog[, keep])
+```
+
+Warning codes are explained in `premrna_designer/README.md`.

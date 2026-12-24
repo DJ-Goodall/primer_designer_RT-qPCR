@@ -1,0 +1,36 @@
+16:51:50 INFO    premrna_designer 1.0.0 (QC from rtqpcr_designer 0.1.0) -> C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\20261218_premRNA_primer_outputs
+16:51:50 INFO    7 target(s): BCL2_NM_000633, HRAS_NM_005343, KRAS_NM_004985, MYC_NM_002467, VEGFA_NM_001025366, TGFBR2_NM_003242, SMARCAL1_NM_014140
+16:51:50 INFO    BCL2_NM_000633: mapped, 3 exons, chr18:63123346-63319769- (0s)
+16:51:50 INFO    HRAS_NM_005343: mapped, 6 exons, chr11:532242-534376- (0s)
+16:51:50 INFO    KRAS_NM_004985: mapped, 5 exons, chr12:25205246-25250929- (0s)
+16:51:50 INFO    MYC_NM_002467: mapped, 3 exons, chr8:127736231-127742951+ (0s)
+16:51:50 INFO    VEGFA_NM_001025366: mapped, 8 exons, chr6:43770211-43786487+ (0s)
+16:51:50 INFO    TGFBR2_NM_003242: mapped, 7 exons, chr3:30606601-30694142+ (0s)
+16:51:50 INFO    SMARCAL1_NM_014140: mapped, 18 exons, chr2:216412484-216483053+ (0s)
+16:51:50 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\premrna_d1y2_8up\fetch_batch.txt -outfmt %s
+16:51:50 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\premrna_vv7cokky\fetch_batch.txt -outfmt %s
+16:51:51 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\premrna_vf1xdkje\fetch_batch.txt -outfmt %s
+16:51:51 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\premrna_5aa_gsqp\fetch_batch.txt -outfmt %s
+16:51:52 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\premrna_rdk_wl81\fetch_batch.txt -outfmt %s
+16:51:52 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\premrna_dlb8a96i\fetch_batch.txt -outfmt %s
+16:51:52 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\GRCh38 -entry_batch C:\Users\Danie\AppData\Local\Temp\premrna_w_rr2_4x\fetch_batch.txt -outfmt %s
+16:51:53 DEBUG   running: C:\Program Files\ncbi-blast-2.16.0+\bin\blastdbcmd.EXE -db C:\Users\Danie\Documents\GitHub\primer_designer_RT-qPCR\databases\blast\refseq_rna -entry all -outfmt %a %t
+16:51:55 INFO    existing mature sets in the RT pool: ACTB, GAPDH, B2M, BCL2, HRAS, KRAS, TGFBR2, MYC, VEGFA, SMARCAL1
+16:57:00 INFO    BCL2_NM_000633: 0 candidate exon-intron boundary set(s) in 2 of 2 intron(s)
+16:57:00 INFO    HRAS_NM_005343: 656 candidate exon-intron boundary set(s) in 5 of 5 intron(s)
+16:57:00 INFO    KRAS_NM_004985: 352 candidate exon-intron boundary set(s) in 4 of 4 intron(s)
+16:57:00 INFO    MYC_NM_002467: 1900 candidate exon-intron boundary set(s) in 2 of 2 intron(s)
+16:57:00 INFO    VEGFA_NM_001025366: 9080 candidate exon-intron boundary set(s) in 7 of 7 intron(s)
+16:57:00 INFO    TGFBR2_NM_003242: 14120 candidate exon-intron boundary set(s) in 6 of 6 intron(s)
+16:57:00 INFO    SMARCAL1_NM_014140: 9396 candidate exon-intron boundary set(s) in 7 of 17 intron(s)
+16:57:01 INFO    specificity round 1: 55 set(s), 165 oligo(s)
+16:57:03 WARNING no boundary design passed for BCL2_NM_000633; trying fully intronic sets
+16:59:01 INFO    BCL2_NM_000633: 4000 candidate intronic set(s) in 2 of 2 intron(s)
+16:59:01 INFO    specificity round 1: 8 set(s), 24 oligo(s)
+16:59:01 WARNING HRAS_NM_005343: 4 of 5 options found
+16:59:01 WARNING KRAS_NM_004985: 3 of 5 options found
+16:59:01 WARNING MYC_NM_002467: 3 of 5 options found
+16:59:19 WARNING 1 recommended set(s) still have pool dimer conflicts (see Pool_crosscheck)
+16:59:21 INFO    wrote premRNA_primer_designs.xlsx and 9 TSV tables
+16:59:59 INFO    report: premRNA_QC_report.html
+16:59:59 INFO    done in 490s

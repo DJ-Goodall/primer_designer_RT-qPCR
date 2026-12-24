@@ -1,0 +1,8 @@
+target	gene	accession	premRNA_length	design	options_requested	options_delivered	exon_map	n_exons	locus	notes	description
+BCL2_NM_000633	BCL2	NM_000633.3	196424	pre-mRNA RT + qPCR	5	5	mapped	3	chr18:63123346-63319769(-)		NM_000633.3 Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA
+HRAS_NM_005343	HRAS	NM_005343.4	3335	pre-mRNA RT + qPCR	5	4	mapped	6	chr11:532242-535576(-)		NM_005343.4 Homo sapiens HRas proto-oncogene, GTPase (HRAS), transcript variant 1, mRNA
+KRAS_NM_004985	KRAS	NM_004985.5	45684	pre-mRNA RT + qPCR	5	3	mapped	5	chr12:25205246-25250929(-)		NM_004985.5 Homo sapiens KRas proto-oncogene, GTPase (KRAS), transcript variant b, mRNA
+MYC_NM_002467	MYC	NM_002467.6	6721	pre-mRNA RT + qPCR	5	3	mapped	3	chr8:127736231-127742951(+)		NM_002467.6 Homo sapiens MYC proto-oncogene, bHLH transcription factor (MYC), transcript variant 1, mRNA
+VEGFA_NM_001025366	VEGFA	NM_001025366.3	16277	pre-mRNA RT + qPCR	5	5	mapped	8	chr6:43770211-43786487(+)		NM_001025366.3 Homo sapiens vascular endothelial growth factor A (VEGFA), transcript variant 1, mRNA
+TGFBR2_NM_003242	TGFBR2	NM_003242.6	87542	pre-mRNA RT + qPCR	5	5	mapped	7	chr3:30606601-30694142(+)		NM_003242.6 Homo sapiens transforming growth factor beta receptor 2 (TGFBR2), transcript variant 2, mRNA
+SMARCAL1_NM_014140	SMARCAL1	NM_014140.4	70570	pre-mRNA RT + qPCR	5	5	mapped	18	chr2:216412484-216483053(+)		NM_014140.4 Homo sapiens SNF2 related chromatin remodeling annealing helicase 1 (SMARCAL1), transcript variant 1, mRNA

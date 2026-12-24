@@ -1,0 +1,7 @@
+n_targets: 7
+n_existing_mature_sets_in_pool: 10
+pool_conflicts_in_recommended: 1
+qpcr_tm_min: 59.16
+qpcr_tm_max: 60.7
+qpcr_tm_spread: 1.54
+qpcr_tm_mean: 60.12

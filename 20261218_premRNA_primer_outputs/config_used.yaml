@@ -1,0 +1,43 @@
+# PRE-mRNA primer design: run configuration for premrna_designer
+#
+#   conda activate rtqpcr-primers
+#   python -m premrna_designer --config config/premrna_config.yaml
+#
+# This is the companion of config/config.yaml, which designs primers for MATURE
+# mRNA. Primer windows and QC thresholds are inherited from that pipeline's
+# defaults (rtqpcr_designer/config.py) and need not be repeated; any of its
+# design / qc / exons / blast / pool / report keys can be overridden here.
+# Copy this file per experiment.
+
+run:
+  name: ""                 # optional; appended to <YYYYMMDD>_premRNA_primer_outputs
+  n_options: 5
+  threads: 8               # parallel design processes and BLAST threads
+
+# Folder names in targets/ (the same mRNA FASTA the mature pipeline uses).
+premrna_targets:
+  - BCL2_NM_000633
+  - HRAS_NM_005343
+  - KRAS_NM_004985
+  - MYC_NM_002467
+  - VEGFA_NM_001025366
+  - TGFBR2_NM_003242
+  - SMARCAL1_NM_014140
+
+# Optional per-target settings.
+#   name:       oligo name prefix ("_premRNA" is added)
+#   n_options:  overrides run.n_options
+#   introns:    only design at these introns, e.g. [2, 3]
+targets: {}
+
+premrna:
+  # Every set crosses an exon-intron boundary; earliest introns are used first.
+  intronic_fallback: true      # fully intronic sets, only for a gene with no passing boundary set
+  intronic_window: 1000        # ... searched in this many nt at the start of each intron
+  repeat_min_copies: 5         # no primer in sequence with this many genomic copies (Alu, L1, ...)
+  transcript_db: databases/blast/refseq_rna
+  # Mature sets that share the RT reaction; new sets are chosen to be compatible. "" = ignore.
+  existing_primers: primer_database/primers_database.csv
+
+blast:
+  word_size: 7                 # Primer-BLAST sensitivity, as in the latest mature runs
